@@ -49,11 +49,6 @@ struct dyld_info_command {
 	uint32_t rebase_off, rebase_size, bind_off, bind_size, weak_bind_off, weak_bind_size,
 	    lazy_bind_off, lazy_bind_size, export_off, export_size;
 };
-struct section_64 {
-	char sectname[16], segname[16];
-	uint64_t addr, size;
-	uint32_t offset, align, reloff, nreloc, flags, reserved1, reserved2, reserved3;
-};
 
 
 #define	MAXSEG	16
